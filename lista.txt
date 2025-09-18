@@ -1,2 +1,3 @@
-lista
-- comprar leche
+Lista de Tareas:
+- [x] Comprar leche
+- Aprender Git
